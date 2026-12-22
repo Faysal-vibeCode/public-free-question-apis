@@ -12,3 +12,7 @@ OpenQuizForge is an MIT-licensed open-source Python platform for generating curr
 - Never emit unescaped `<`, `>`, or `&` directly into ReportLab `Paragraph(...)` strings; always use `_esc(...)` in `pdf_exporter.py`.
 - Always enforce epistemic tagging for 2027 (`scheduled_2027` or `analytical_projection_2027`, never `historical_verified`).
 - Maintain full offline zero-key execution compatibility (`provider="auto"` falls back cleanly to `offline_hybrid`).
+
+## Git & GitHub Auto-Push Policy
+- Remote `origin`: `https://github.com/Faysal-vibeCode/public-free-question-apis.git`
+- After completing and verifying (`pytest -v -W default`) any build, feature, or code change, immediately stage intended changes, commit with a conventional commit message, and push to `origin` (`.\scripts\sync-github.ps1` or `git push -u origin HEAD` with `GIT_ASKPASS` unset).

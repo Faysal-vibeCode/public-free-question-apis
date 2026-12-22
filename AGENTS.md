@@ -11,3 +11,10 @@ OpenQuizForge is an open-source Python question-generation API, hybrid symbolic/
 - CLI: `openquiz generate ... --pdf <file> --csv <file> --json <file>`
 - MCP Server: `python -m openquizforge.mcp_server.server` (tools: `list_supported_taxonomy`, `generate_quiz_questions`, `export_quiz_pdf`, `export_quiz_csv`, `search_question_bank`)
 - Tests: `pytest -v` (follow strict TDD and verify all tests pass before finishing edits)
+
+## Git & GitHub Auto-Push Policy
+- Remote `origin`: `https://github.com/Faysal-vibeCode/public-free-question-apis.git`
+- Whenever you build a feature, fix a bug, update docs, or make any verified change in this repository:
+  1. Run `.\.venv\Scripts\python.exe -m pytest -v -W default` to verify all tests pass.
+  2. Stage the intended changes (`git add`), create a clear conventional commit (`git commit -m "..."`), and immediately push to GitHub (`origin`) on the active branch (clearing `GIT_ASKPASS` / `VSCODE_GIT_ASKPASS_*` or running `.\scripts\sync-github.ps1`).
+  3. Never leave completed, verified work unpushed unless the user explicitly asks to hold off or GitHub authentication fails (in which case report the error immediately).
