@@ -1,0 +1,9 @@
+{
+  "name": "openquizforge",
+  "version": "1.0.0",
+  "description": "Open-source Python quiz question generator (35 global subjects + custom topics, Nursery-PhD, O/A-Level, 4 difficulties, 1701-2027) with PDF & CSV export and MCP tools.",
+  "author": {
+    "name": "OpenQuizForge Contributors"
+  },
+  "license": "MIT"
+}

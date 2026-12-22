@@ -1,0 +1,439 @@
+{
+  "quiz_id": "22f016e4-5c51-4727-9593-56e055933681",
+  "title": "Mathematics (Calculus) — A-Level (Cambridge AS & A2) Assessment",
+  "created_at": "2026-12-22T17:45:25.977066Z",
+  "subject": "Mathematics",
+  "subtopic": "Calculus",
+  "education_level": "a_level",
+  "difficulty_summary": {
+    "entry": 2,
+    "intermediate": 2,
+    "advanced": 2,
+    "expert": 2
+  },
+  "year_range": "1701-2027",
+  "region": "Global",
+  "language": "en",
+  "total_questions": 8,
+  "total_points": 44,
+  "estimated_duration_minutes": 22,
+  "provider_used": "offline_hybrid",
+  "questions": [
+    {
+      "id": "a102be12-01c0-450c-979d-2734e48a4fe8",
+      "content_hash": "d5d03d928f6530a1",
+      "subject": "Mathematics",
+      "subtopic": "Calculus",
+      "education_level": "a_level",
+      "difficulty": "entry",
+      "bloom_level": "Remember & Understand",
+      "question_type": "mcq_single",
+      "region": "Global",
+      "language": "en",
+      "time_period": {
+        "year_or_range": "1701-2027",
+        "focus_year": 1748,
+        "epistemic_status": "historical_verified"
+      },
+      "question_text": "Find the first derivative d/dx of f(x) = 3x^2.",
+      "options": [
+        {
+          "label": "A",
+          "text": "6x",
+          "misconception_note": null
+        },
+        {
+          "label": "B",
+          "text": "6x^2",
+          "misconception_note": "Applied an adjacent formula or omitted a coefficient factor."
+        },
+        {
+          "label": "C",
+          "text": "x^3",
+          "misconception_note": "Off-by-one or inverse-operation misconception."
+        },
+        {
+          "label": "D",
+          "text": "3x",
+          "misconception_note": "Sign or arithmetic slip during intermediate simplification."
+        }
+      ],
+      "correct_answer": "A",
+      "canonical_answer_text": "6x",
+      "explanation": "By the power rule d/dx(c*x^n) = c*n*x^(n-1): d/dx(3x^2) = 3*2*x^1 = 6x.",
+      "points": 3,
+      "estimated_time_seconds": 90,
+      "tags": [
+        "mathematics",
+        "calculus",
+        "a_level",
+        "entry",
+        "sympy_verified"
+      ]
+    },
+    {
+      "id": "64412801-2b0c-48d8-ba17-9dd4423a67df",
+      "content_hash": "b7befa14e824715a",
+      "subject": "Mathematics",
+      "subtopic": "Calculus",
+      "education_level": "a_level",
+      "difficulty": "intermediate",
+      "bloom_level": "Apply",
+      "question_type": "mcq_single",
+      "region": "Global",
+      "language": "en",
+      "time_period": {
+        "year_or_range": "1701-2027",
+        "focus_year": 1771,
+        "epistemic_status": "historical_verified"
+      },
+      "question_text": "Evaluate the definite integral of (4x + 4) dx from x = 0 to x = 2.",
+      "options": [
+        {
+          "label": "A",
+          "text": "20",
+          "misconception_note": "Applied an adjacent formula or omitted a coefficient factor."
+        },
+        {
+          "label": "B",
+          "text": "12",
+          "misconception_note": "Sign or arithmetic slip during intermediate simplification."
+        },
+        {
+          "label": "C",
+          "text": "7",
+          "misconception_note": "Computational estimation error."
+        },
+        {
+          "label": "D",
+          "text": "16",
+          "misconception_note": null
+        }
+      ],
+      "correct_answer": "D",
+      "canonical_answer_text": "16",
+      "explanation": "Antiderivative is (4/2)x^2 + 4x. Evaluating from 0 to 2 yields (4/2)*2^2 + 4*2 = 16.",
+      "points": 4,
+      "estimated_time_seconds": 126,
+      "tags": [
+        "mathematics",
+        "calculus",
+        "a_level",
+        "intermediate",
+        "sympy_verified"
+      ]
+    },
+    {
+      "id": "3f07d20d-e756-4768-83d7-c0915d2d648c",
+      "content_hash": "a4ce553b09b9b822",
+      "subject": "Mathematics",
+      "subtopic": "Calculus",
+      "education_level": "a_level",
+      "difficulty": "advanced",
+      "bloom_level": "Analyze & Evaluate",
+      "question_type": "mcq_single",
+      "region": "Global",
+      "language": "en",
+      "time_period": {
+        "year_or_range": "1701-2027",
+        "focus_year": 1794,
+        "epistemic_status": "historical_verified"
+      },
+      "question_text": "Let g(x) = (2x^2 + 6) * e^x. Compute the exact value of g'(0).",
+      "options": [
+        {
+          "label": "A",
+          "text": "12",
+          "misconception_note": "Off-by-one or inverse-operation misconception."
+        },
+        {
+          "label": "B",
+          "text": "6",
+          "misconception_note": null
+        },
+        {
+          "label": "C",
+          "text": "4",
+          "misconception_note": "Sign or arithmetic slip during intermediate simplification."
+        },
+        {
+          "label": "D",
+          "text": "8",
+          "misconception_note": "Applied an adjacent formula or omitted a coefficient factor."
+        }
+      ],
+      "correct_answer": "B",
+      "canonical_answer_text": "6",
+      "explanation": "Using the product rule, g'(x) = (4x + 2x^2 + 6) * e^x. Substituting x = 0 gives (0 + 0 + 6) * 1 = 6.",
+      "points": 6,
+      "estimated_time_seconds": 180,
+      "tags": [
+        "mathematics",
+        "calculus",
+        "a_level",
+        "advanced",
+        "sympy_verified"
+      ]
+    },
+    {
+      "id": "38927195-95a9-4275-8a6b-e742ac627bda",
+      "content_hash": "9b58d11658d85981",
+      "subject": "Mathematics",
+      "subtopic": "Calculus",
+      "education_level": "a_level",
+      "difficulty": "expert",
+      "bloom_level": "Evaluate & Create",
+      "question_type": "mcq_single",
+      "region": "Global",
+      "language": "en",
+      "time_period": {
+        "year_or_range": "1701-2027",
+        "focus_year": 1817,
+        "epistemic_status": "historical_verified"
+      },
+      "question_text": "Consider f(x) = 6x^3 - 72x. At its positive stationary point x = 2, determine f''(2) to classify its local extremum.",
+      "options": [
+        {
+          "label": "A",
+          "text": "36",
+          "misconception_note": "Applied an adjacent formula or omitted a coefficient factor."
+        },
+        {
+          "label": "B",
+          "text": "72",
+          "misconception_note": null
+        },
+        {
+          "label": "C",
+          "text": "0",
+          "misconception_note": "Off-by-one or inverse-operation misconception."
+        },
+        {
+          "label": "D",
+          "text": "-72",
+          "misconception_note": "Sign or arithmetic slip during intermediate simplification."
+        }
+      ],
+      "correct_answer": "B",
+      "canonical_answer_text": "72",
+      "explanation": "f'(x) = 18x^2 - 72 = 0 at x = +/-2. Then f''(x) = 36x, so f''(2) = 72 > 0, confirming a strict local minimum.",
+      "points": 9,
+      "estimated_time_seconds": 252,
+      "tags": [
+        "mathematics",
+        "calculus",
+        "a_level",
+        "expert",
+        "sympy_verified"
+      ]
+    },
+    {
+      "id": "925f3314-3b7e-4e64-a971-0d7c26352c07",
+      "content_hash": "48cab0921d2c14ac",
+      "subject": "Mathematics",
+      "subtopic": "Calculus",
+      "education_level": "a_level",
+      "difficulty": "entry",
+      "bloom_level": "Remember & Understand",
+      "question_type": "mcq_single",
+      "region": "Global",
+      "language": "en",
+      "time_period": {
+        "year_or_range": "1701-2027",
+        "focus_year": 1840,
+        "epistemic_status": "historical_verified"
+      },
+      "question_text": "Find the first derivative d/dx of f(x) = 8x^2.",
+      "options": [
+        {
+          "label": "A",
+          "text": "16x^2",
+          "misconception_note": "Applied an adjacent formula or omitted a coefficient factor."
+        },
+        {
+          "label": "B",
+          "text": "8x^3/3",
+          "misconception_note": "Off-by-one or inverse-operation misconception."
+        },
+        {
+          "label": "C",
+          "text": "8x",
+          "misconception_note": "Sign or arithmetic slip during intermediate simplification."
+        },
+        {
+          "label": "D",
+          "text": "16x",
+          "misconception_note": null
+        }
+      ],
+      "correct_answer": "D",
+      "canonical_answer_text": "16x",
+      "explanation": "By the power rule d/dx(c*x^n) = c*n*x^(n-1): d/dx(8x^2) = 8*2*x^1 = 16x.",
+      "points": 3,
+      "estimated_time_seconds": 90,
+      "tags": [
+        "mathematics",
+        "calculus",
+        "a_level",
+        "entry",
+        "sympy_verified"
+      ]
+    },
+    {
+      "id": "56909a8b-eea8-47ae-ba6f-6f16c43ab576",
+      "content_hash": "9692d6e574ea693d",
+      "subject": "Mathematics",
+      "subtopic": "Calculus",
+      "education_level": "a_level",
+      "difficulty": "intermediate",
+      "bloom_level": "Apply",
+      "question_type": "mcq_single",
+      "region": "Global",
+      "language": "en",
+      "time_period": {
+        "year_or_range": "1701-2027",
+        "focus_year": 1863,
+        "epistemic_status": "historical_verified"
+      },
+      "question_text": "Evaluate the definite integral of (2x + 2) dx from x = 0 to x = 2.",
+      "options": [
+        {
+          "label": "A",
+          "text": "8",
+          "misconception_note": null
+        },
+        {
+          "label": "B",
+          "text": "22",
+          "misconception_note": "Computational estimation error."
+        },
+        {
+          "label": "C",
+          "text": "6",
+          "misconception_note": "Sign or arithmetic slip during intermediate simplification."
+        },
+        {
+          "label": "D",
+          "text": "10",
+          "misconception_note": "Applied an adjacent formula or omitted a coefficient factor."
+        }
+      ],
+      "correct_answer": "A",
+      "canonical_answer_text": "8",
+      "explanation": "Antiderivative is (2/2)x^2 + 2x. Evaluating from 0 to 2 yields (2/2)*2^2 + 2*2 = 8.",
+      "points": 4,
+      "estimated_time_seconds": 126,
+      "tags": [
+        "mathematics",
+        "calculus",
+        "a_level",
+        "intermediate",
+        "sympy_verified"
+      ]
+    },
+    {
+      "id": "8417d0fd-3682-4f64-89f7-360adf4826f0",
+      "content_hash": "d6b32e0ee62c2247",
+      "subject": "Mathematics",
+      "subtopic": "Calculus",
+      "education_level": "a_level",
+      "difficulty": "advanced",
+      "bloom_level": "Analyze & Evaluate",
+      "question_type": "mcq_single",
+      "region": "Global",
+      "language": "en",
+      "time_period": {
+        "year_or_range": "1701-2027",
+        "focus_year": 1886,
+        "epistemic_status": "historical_verified"
+      },
+      "question_text": "Let g(x) = (2x^2 + 5) * e^x. Compute the exact value of g'(0).",
+      "options": [
+        {
+          "label": "A",
+          "text": "10",
+          "misconception_note": "Off-by-one or inverse-operation misconception."
+        },
+        {
+          "label": "B",
+          "text": "4",
+          "misconception_note": "Sign or arithmetic slip during intermediate simplification."
+        },
+        {
+          "label": "C",
+          "text": "7",
+          "misconception_note": "Applied an adjacent formula or omitted a coefficient factor."
+        },
+        {
+          "label": "D",
+          "text": "5",
+          "misconception_note": null
+        }
+      ],
+      "correct_answer": "D",
+      "canonical_answer_text": "5",
+      "explanation": "Using the product rule, g'(x) = (4x + 2x^2 + 5) * e^x. Substituting x = 0 gives (0 + 0 + 5) * 1 = 5.",
+      "points": 6,
+      "estimated_time_seconds": 180,
+      "tags": [
+        "mathematics",
+        "calculus",
+        "a_level",
+        "advanced",
+        "sympy_verified"
+      ]
+    },
+    {
+      "id": "b99ff4f7-4e02-4200-9bcb-26652267c9a9",
+      "content_hash": "2a3cc57bc49eaecc",
+      "subject": "Mathematics",
+      "subtopic": "Calculus",
+      "education_level": "a_level",
+      "difficulty": "expert",
+      "bloom_level": "Evaluate & Create",
+      "question_type": "mcq_single",
+      "region": "Global",
+      "language": "en",
+      "time_period": {
+        "year_or_range": "1701-2027",
+        "focus_year": 1909,
+        "epistemic_status": "historical_verified"
+      },
+      "question_text": "Consider f(x) = 3x^3 - 225x. At its positive stationary point x = 5, determine f''(5) to classify its local extremum.",
+      "options": [
+        {
+          "label": "A",
+          "text": "45",
+          "misconception_note": "Applied an adjacent formula or omitted a coefficient factor."
+        },
+        {
+          "label": "B",
+          "text": "0",
+          "misconception_note": "Off-by-one or inverse-operation misconception."
+        },
+        {
+          "label": "C",
+          "text": "-90",
+          "misconception_note": "Sign or arithmetic slip during intermediate simplification."
+        },
+        {
+          "label": "D",
+          "text": "90",
+          "misconception_note": null
+        }
+      ],
+      "correct_answer": "D",
+      "canonical_answer_text": "90",
+      "explanation": "f'(x) = 9x^2 - 225 = 0 at x = +/-5. Then f''(x) = 18x, so f''(5) = 90 > 0, confirming a strict local minimum.",
+      "points": 9,
+      "estimated_time_seconds": 252,
+      "tags": [
+        "mathematics",
+        "calculus",
+        "a_level",
+        "expert",
+        "sympy_verified"
+      ]
+    }
+  ]
+}

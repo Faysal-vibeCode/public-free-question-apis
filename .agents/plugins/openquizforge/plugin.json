@@ -1,0 +1,14 @@
+{
+  "name": "openquizforge",
+  "displayName": "OpenQuizForge Question & Quiz Engine",
+  "version": "1.0.0",
+  "description": "Generate curriculum-aligned quiz questions with answers across 35 global subjects, Nursery to PhD (O/A-Level), 4 difficulty tiers, and 1701-2027 eras, exporting ready-to-use PDF and CSV files.",
+  "author": {
+    "name": "OpenQuizForge Contributors"
+  },
+  "suggestedPrompts": [
+    "Generate an 8-question A-Level Calculus quiz across all four difficulty levels and export both PDF and CSV",
+    "Create an MBA Strategy and 2027 AI Governance assessment booklet with answer key PDF",
+    "Build a Nursery through Grade 5 Science and Geography quiz package in CSV format"
+  ]
+}

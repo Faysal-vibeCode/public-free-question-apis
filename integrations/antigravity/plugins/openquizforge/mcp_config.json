@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "openquizforge-mcp": {
+      "command": "openquiz-mcp",
+      "args": []
+    }
+  }
+}
